@@ -43,6 +43,15 @@ a{text-decoration:none;color:inherit}
 .lx-chip svg{width:26px;height:26px}
 .lx-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .lx-fine{margin-top:20px;font-size:13px;color:rgba(255,255,255,.75)}
+.lx-gal{margin-top:44px;display:grid;gap:16px}
+.lx-row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.lx-track{display:flex;gap:16px;width:max-content;animation:lx-drift 46s linear infinite}
+.r2 .lx-track{animation:lx-drift-r 68s linear infinite}
+.lx-track img{width:300px;height:200px;object-fit:cover;border-radius:18px;box-shadow:0 10px 30px rgba(76,29,149,.12)}
+.lx-row:hover .lx-track{animation-play-state:paused}
+@keyframes lx-drift{to{transform:translateX(-50%)}}
+@keyframes lx-drift-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (max-width:640px){.lx-track img{width:210px;height:140px}}
 </style><style>
 /* intro / stats */
 .lx-intro{background:var(--blush);padding:96px 0}
@@ -97,16 +106,16 @@ a{text-decoration:none;color:inherit}
 .lx-steps h3{margin:0 0 8px;font-size:17px;font-weight:800}
 .lx-steps p{margin:0;font-size:13.5px;color:var(--mut);line-height:1.6}
 /* areas */
-.lx-tiles{display:grid;gap:16px;margin-top:40px;grid-template-columns:1fr 1fr}
-@media(min-width:900px){.lx-tiles{grid-template-columns:repeat(4,1fr)}}
-.lx-tile{position:relative;border-radius:22px;min-height:150px;display:flex;align-items:flex-end;padding:20px;overflow:hidden;color:#fff;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:15px;transition:transform .3s}
+
+@media(min-width:900px){}
+
 .lx-tile:hover{transform:translateY(-5px) scale(1.015)}
 .lx-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,21,32,.05),rgba(19,21,32,.45))}
 .lx-tile span{position:relative;z-index:1}
-.t1{background:linear-gradient(135deg,#f43f5e,#fb923c)}.t2{background:linear-gradient(135deg,#a855f7,#f43f5e)}
-.t3{background:linear-gradient(135deg,#6366f1,#a855f7)}.t4{background:linear-gradient(135deg,#f59e0b,#f43f5e)}
-.t5{background:linear-gradient(135deg,#ec4899,#8b5cf6)}.t6{background:linear-gradient(135deg,#f43f5e,#7c3aed)}
-.t7{background:linear-gradient(135deg,#fb7185,#f59e0b)}.t8{background:linear-gradient(135deg,#8b5cf6,#ec4899)}
+
+
+
+
 /* about split */
 .lx-photo{border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(19,21,32,.14)}
 .lx-photo img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
@@ -147,7 +156,7 @@ a{text-decoration:none;color:inherit}
 <a class="fs-banner" href="#offer" data-goatcounter-click="london-banner-click" data-goatcounter-title="LondonMarketingServices.com banner-click"><b>This domain is for sale</b><span>LondonMarketingServices.com &middot; Make an offer</span></a>
 <div class="lx-progress" id="lxp"></div>
 
-<section class="lx-hero" id="top"><header class="lx-top"><a class="lx-brand" href="#top">London<b>Marketing</b><span>Services</span></a><nav class="lx-nav" aria-label="Sections"><a href="#services">Services</a><a href="#about">Why the name</a><a href="#london">Areas</a><a href="#faq">FAQ</a><a class="lx-navpill" href="#offer">Make an offer</a></nav></header><div class="bg" id="lxbg"></div><div class="veil"></div><div class="in">
+<section class="lx-hero" id="top"><header class="lx-top"><a class="lx-brand" href="#top">London<b>Marketing</b><span>Services</span></a><nav class="lx-nav" aria-label="Sections"><a href="#services">Services</a><a href="#about">Why the name</a><a href="#london">Gallery</a><a href="#faq">FAQ</a><a class="lx-navpill" href="#offer">Make an offer</a></nav></header><div class="bg" id="lxbg"></div><div class="veil"></div><div class="in">
 <span class="lx-badge">Concept page for this domain</span>
 <h1 class="lx-h1" id="lxh1">Marketing services for <span class="accent">London</span> businesses.</h1>
 <p class="lx-sub">Search, social media, ads, branding and web design, explained in plain words. This is an example of what a site on this domain could look like.</p>
@@ -200,19 +209,14 @@ a{text-decoration:none;color:inherit}
 <li class="rv"><span class="num">3</span><h3>Launch</h3><p>Build the pages, posts or adverts and put them live.</p></li>
 <li class="rv"><span class="num">4</span><h3>Review</h3><p>Look at the numbers on a regular schedule and adjust.</p></li>
 </ol></div></section>
-<section class="lx-sec" id="london"><div class="lx-wrap lx-cen">
-<h2 class="lx-h2 rv">Every London market<span class="dot">.</span></h2>
-<p class="lx-p rv" style="max-width:560px;margin:0 auto">London is made of many local markets. A site on this domain could cover them all.</p>
-<div class="lx-tiles" style="text-align:left">
-<div class="lx-tile t1 rv"><span>Central London.</span></div>
-<div class="lx-tile t2 rv"><span>The City &amp; Shoreditch.</span></div>
-<div class="lx-tile t3 rv"><span>Canary Wharf.</span></div>
-<div class="lx-tile t4 rv"><span>Camden &amp; Islington.</span></div>
-<div class="lx-tile t5 rv"><span>South London.</span></div>
-<div class="lx-tile t6 rv"><span>West London.</span></div>
-<div class="lx-tile t7 rv"><span>East London.</span></div>
-<div class="lx-tile t8 rv"><span>North London.</span></div>
-</div></div></section>
+<section class="lx-sec" id="london" style="overflow:hidden"><div class="lx-wrap lx-cen">
+<h2 class="lx-h2 rv">London, in every frame<span class="dot">.</span></h2>
+<p class="lx-p rv" style="max-width:560px;margin:0 auto">Eight real views of the city. A site on this domain could put a brand in front of all of them.</p>
+</div>
+<div class="lx-gal rv">
+<div class="lx-row"><div class="lx-track"><img src="assets/1-area-central.jpg" alt="Trafalgar Square, central London" loading="lazy"><img src="assets/2-area-city.jpg" alt="The Gherkin in the City of London" loading="lazy"><img src="assets/3-area-canary.jpg" alt="Canary Wharf skyline at night" loading="lazy"><img src="assets/4-area-camden.jpg" alt="Camden Lock market" loading="lazy"><img src="assets/5-area-south.jpg" alt="Cutty Sark on the Thames, Greenwich" loading="lazy"><img src="assets/6-area-west.jpg" alt="Colourful houses in Notting Hill" loading="lazy"><img src="assets/7-area-east.jpg" alt="Brick Lane, east London" loading="lazy"><img src="assets/8-area-north.jpg" alt="View from Hampstead Heath" loading="lazy"><img src="assets/1-area-central.jpg" alt="Trafalgar Square, central London" loading="lazy"><img src="assets/2-area-city.jpg" alt="The Gherkin in the City of London" loading="lazy"><img src="assets/3-area-canary.jpg" alt="Canary Wharf skyline at night" loading="lazy"><img src="assets/4-area-camden.jpg" alt="Camden Lock market" loading="lazy"><img src="assets/5-area-south.jpg" alt="Cutty Sark on the Thames, Greenwich" loading="lazy"><img src="assets/6-area-west.jpg" alt="Colourful houses in Notting Hill" loading="lazy"><img src="assets/7-area-east.jpg" alt="Brick Lane, east London" loading="lazy"><img src="assets/8-area-north.jpg" alt="View from Hampstead Heath" loading="lazy"></div></div>
+<div class="lx-row r2"><div class="lx-track"><img src="assets/8-area-north.jpg" alt="View from Hampstead Heath" loading="lazy"><img src="assets/7-area-east.jpg" alt="Brick Lane, east London" loading="lazy"><img src="assets/6-area-west.jpg" alt="Colourful houses in Notting Hill" loading="lazy"><img src="assets/5-area-south.jpg" alt="Cutty Sark on the Thames, Greenwich" loading="lazy"><img src="assets/4-area-camden.jpg" alt="Camden Lock market" loading="lazy"><img src="assets/3-area-canary.jpg" alt="Canary Wharf skyline at night" loading="lazy"><img src="assets/2-area-city.jpg" alt="The Gherkin in the City of London" loading="lazy"><img src="assets/1-area-central.jpg" alt="Trafalgar Square, central London" loading="lazy"><img src="assets/8-area-north.jpg" alt="View from Hampstead Heath" loading="lazy"><img src="assets/7-area-east.jpg" alt="Brick Lane, east London" loading="lazy"><img src="assets/6-area-west.jpg" alt="Colourful houses in Notting Hill" loading="lazy"><img src="assets/5-area-south.jpg" alt="Cutty Sark on the Thames, Greenwich" loading="lazy"><img src="assets/4-area-camden.jpg" alt="Camden Lock market" loading="lazy"><img src="assets/3-area-canary.jpg" alt="Canary Wharf skyline at night" loading="lazy"><img src="assets/2-area-city.jpg" alt="The Gherkin in the City of London" loading="lazy"><img src="assets/1-area-central.jpg" alt="Trafalgar Square, central London" loading="lazy"></div></div>
+</div></section>
 <section class="lx-sec lx-tint" id="about"><div class="lx-wrap lx-split">
 <div class="lx-photo rv"><img src="assets/hero.jpg" alt="The City of London skyline at dusk" loading="lazy"></div>
 <div class="rv"><span class="lx-kick">About the name</span>
@@ -254,7 +258,7 @@ a{text-decoration:none;color:inherit}
 <script>document.getElementById("offerForm").addEventListener("submit",function(e){e.preventDefault();var f=e.target,m=document.getElementById("offerMsg"),b=f.querySelector("button");b.disabled=true;m.textContent="Sending...";fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(function(r){return r.json()}).then(function(j){if(j.success){m.textContent="Thank you. Your offer was sent.";f.reset();if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"london-offer-sent",title:"LondonMarketingServices.com offer sent",event:true})}else{m.textContent="Could not send. Please try again.";b.disabled=false}}).catch(function(){m.textContent="Could not send. Please try again.";b.disabled=false})})</script>
 <script data-goatcounter="https://taharsites.goatcounter.com/count" data-goatcounter-settings='{"path":"/london"}' async src="//gc.zgo.at/count.js"></script>
 <footer class="lx-foot"><b style="color:var(--ink)">LondonMarketingServices.com</b>
-<div class="cols"><a href="#services">Services</a><a href="#process">Process</a><a href="#london">Areas</a><a href="#about">About the name</a><a href="#faq">FAQ</a><a href="#offer">Make an offer</a></div>
+<div class="cols"><a href="#services">Services</a><a href="#process">Process</a><a href="#london">Gallery</a><a href="#about">About the name</a><a href="#faq">FAQ</a><a href="#offer">Make an offer</a></div>
 <div>A page for the domain. Not an agency and not connected to any existing company.</div>
-<div class="credit">Skyline photo: Diliff, CC BY-SA 3.0, via Wikimedia Commons.</div></footer>
+<div class="credit">Skyline photo: Diliff, CC BY-SA 3.0, via Wikimedia Commons. Area photos: Wikimedia Commons contributors, CC BY / CC BY-SA.</div></footer>
 </body></html>
